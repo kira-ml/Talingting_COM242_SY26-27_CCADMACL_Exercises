@@ -7,6 +7,10 @@
 
 This public repository contains my completed exercise notebooks for CCADMACL. All notebooks are saved with their executed outputs (tables, metrics, and plots).
 
+## Exercise 3 submission file
+
+Following the assignment tab's required filename, the Exercise 3 notebook is also saved at the repository root as **[Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb)**.
+
 ## Exercises
 
 | # | Notebook | Topic |
@@ -22,6 +26,7 @@ This public repository contains my completed exercise notebooks for CCADMACL. Al
 ```text
 CCADMACL-Exercises/
 ├── README.md
+├── Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb
 ├── Exercise_1/
 │   └── Exercise_1_Talingting_COM242.ipynb
 ├── Exercise_2/
