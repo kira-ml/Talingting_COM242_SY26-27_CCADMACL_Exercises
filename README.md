@@ -24,7 +24,7 @@ Following the assignment tab's required filename, the Exercise 3 notebook is als
 ## Repository structure
 
 ```text
-CCADMACL-Exercises/
+Talingting_COM242_SY26-27_CCADMACL_Exercises/
 ├── README.md
 ├── Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb
 ├── Exercise_1/
