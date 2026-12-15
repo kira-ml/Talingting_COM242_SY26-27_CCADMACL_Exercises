@@ -7,9 +7,18 @@
 
 This public repository contains my completed exercise notebooks for CCADMACL. All notebooks are saved with their executed outputs (tables, metrics, and plots).
 
-## Exercise 3 submission file
+## Submission files (Exercises 3–5)
 
-Following the assignment tab's required filename, the Exercise 3 notebook is also saved at the repository root as **[Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb)**.
+Following the assignment tab's required filename, the Exercise 3–5 notebooks are saved as `Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb`:
+
+| Exercise | Location | Direct file |
+|---|---|---|
+| 3 | Repository root | [Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb) |
+| 3 | `Exercise_3/` | [Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Exercise_3/Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb) |
+| 4 | `Exercise_4/` | [Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Exercise_4/Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb) |
+| 5 | `Exercise_5/` | [Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb](Exercise_5/Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb) |
+
+The repository-root copy is the Exercise 3 submission file already shared for the Exercise 3 assignment tab. The copies inside the exercise folders keep the same required filename for Exercises 3, 4, and 5.
 
 ## Exercises
 
@@ -33,6 +42,7 @@ Talingting_COM242_SY26-27_CCADMACL_Exercises/
 │   └── Exercise_2_Talingting_COM242.ipynb
 ├── Exercise_3/
 │   ├── Exercise_3_Talingting_COM242.ipynb
+│   ├── Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb
 │   └── ex3_output/
 │       ├── ex3_final_clusters.csv
 │       ├── ex3_part1_numeric.csv
@@ -44,9 +54,11 @@ Talingting_COM242_SY26-27_CCADMACL_Exercises/
 │       ├── ex3_part6_scaled.csv
 │       └── ex3_part7_pca.csv
 ├── Exercise_4/
-│   └── Exercise_4_Talingting_COM242.ipynb
+│   ├── Exercise_4_Talingting_COM242.ipynb
+│   └── Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb
 └── Exercise_5/
-    └── Exercise_5_Talingting_COM242.ipynb
+    ├── Exercise_5_Talingting_COM242.ipynb
+    └── Talingting_COM242_SY26-27_CCADMACL_Exercises.ipynb
 ```
 
 ## Exercise 3 — required output files
